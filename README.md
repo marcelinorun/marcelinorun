@@ -3,40 +3,54 @@
   <img src="assets/profile-header-claro.svg" width="100%" alt="marcelino.run · Eu construo software. E mostro como funciona.">
 </picture>
 
-# Marcelino Gustavo
+# Oi, eu sou o Marcelino 👋
 
-Sou desenvolvedor em Maceió, Alagoas. Crio sites, aplicativos e sistemas para quem precisa vender ingressos, receber pedidos ou apresentar um trabalho.
+Sou desenvolvedor full-stack em **Maceió, Alagoas**. Gosto de pegar uma ideia do primeiro rabisco até o servidor. E tenho uma mania de imaginar a tela na mão de quem vai usá-la no dia mais corrido do ano.
 
-Gosto de mostrar como uma decisão de interface muda o que acontece depois do clique. Na portaria de um evento, por exemplo, ler o código de um ingresso e confirmar a entrada são duas etapas diferentes.
+No **Viral Tickets**, por exemplo, penso na fila andando, no celular com o brilho baixo e em quem está na portaria com segundos pra decidir.
 
-[Meu site](https://marcelino.run) · [Serviços e contato](https://links.marcelino.run) · [E-mail](mailto:marcelino.rundev@gmail.com)
+<details>
+<summary><strong>O leitor apitou. Já posso liberar a entrada?</strong></summary>
 
-## Aplicativos e operação
+Ainda falta uma resposta. A câmera conseguiu ler o QR, mas o sistema precisa confirmar a entrada. Se eu mostrar o mesmo sinal nos dois momentos, quem está na portaria pode entender que está tudo certo antes da hora.
 
-![Viral Tickets e One Delivery](assets/portfolio/operacao.jpg)
+Por isso separei os estados da tela. Dá pra acompanhar a diferença nas capturas de demonstração.
 
-- **[Viral Tickets](https://github.com/marcelinorun/viraltickets-showcase)** — da carteira do participante à confirmação da entrada. O estudo reúne as decisões do produto e uma galeria de 43 telas de demonstração e teste.
-- **[One Delivery](https://github.com/marcelinorun/one-delivery-showcase)** — uma página com caminhos diferentes para quem pede e para quem quer receber pedidos.
+[Pronto para ler](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas/operacao.md#app-checkin-leitura) → [Confirmação pendente](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas/operacao.md#app-checkin-pendente) → [Entrada confirmada](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas/operacao.md#app-checkin-confirmado)
 
-## Sites e portfólios
+</details>
 
-![JAPA Designer, HLV Digital, César Motion e Lukz do Beat](assets/portfolio/sites.jpg)
+[Meu site](https://marcelino.run) · [Ver as 43 telas do Viral](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas.md) · [Falar comigo](mailto:marcelino.rundev@gmail.com)
 
-| Projeto | Uma decisão de interface |
-| --- | --- |
-| [JAPA Designer](https://github.com/marcelinorun/japa-designer-showcase) | Como separar referências de design por tipo de trabalho. |
-| [HLV Digital](https://github.com/marcelinorun/hlv-digital-showcase) | Como conectar o acervo de uma agência aos serviços que ela oferece. |
-| [César Motion](https://github.com/marcelinorun/cesar-motion-showcase) | Como apresentar filmes e estudos de movimento já pelas capas. |
-| [Lukz do Beat](https://github.com/marcelinorun/lukz-do-beat-showcase) | Como levar o visitante das fotos de palco à consulta de uma data. |
+## Da fila do show à sacola do delivery
 
-## Como trabalho
+<a href="https://github.com/marcelinorun/viraltickets-showcase"><img width="100%" src="assets/portfolio/viral-projeto.png" alt="Viral Tickets · Ingressos, vendas e controle de entrada"></a>
 
-Começo por uma tarefa concreta. Desenho o caminho na interface, conecto os serviços e verifico os estados que a pessoa pode encontrar. A escolha das ferramentas depende da operação e de quem vai manter o projeto.
+<a href="https://github.com/marcelinorun/one-delivery-showcase"><img width="100%" src="assets/portfolio/one-projeto.png" alt="One Delivery · Pedidos, entregas e gestão de lojas"></a>
 
-- **Web e aplicativos** · JavaScript, TypeScript, PHP, Flutter e Dart.
-- **APIs e dados** · Node.js, Go, MySQL, MariaDB e PostgreSQL.
-- **Infraestrutura** · Linux, Docker, Nginx, Proxmox e Cloudflare.
+## Cada projeto com a cara de quem assina
 
-Os estudos apresentam interfaces públicas e exemplos de demonstração. O código privado dos produtos fica com os projetos de origem. As marcas e as peças exibidas nas capturas pertencem aos respectivos titulares.
+Um designer quer mostrar a variedade do trabalho. Um DJ precisa mostrar a energia do show e facilitar o convite para o próximo. É aí que eu mais gosto de brincar com tipografia, movimento e navegação.
 
-[Vamos conversar sobre o seu projeto?](mailto:marcelino.rundev@gmail.com)
+<a href="https://github.com/marcelinorun/japa-designer-showcase"><img width="100%" src="assets/portfolio/japa-projeto.png" alt="JAPA Designer · Galeria de design e orçamentos"></a>
+
+<a href="https://github.com/marcelinorun/hlv-digital-showcase"><img width="100%" src="assets/portfolio/hlv-projeto.png" alt="HLV Digital · Portfólio e serviços da agência"></a>
+
+<a href="https://github.com/marcelinorun/cesar-motion-showcase"><img width="100%" src="assets/portfolio/cesar-projeto.png" alt="César Motion · Filmes e projetos de motion design"></a>
+
+<a href="https://github.com/marcelinorun/lukz-do-beat-showcase"><img width="100%" src="assets/portfolio/lukz-projeto.png" alt="Lukz do Beat · Shows, fotos e agenda artística"></a>
+
+<details>
+<summary><strong>Prefere olhar por baixo do capô?</strong></summary>
+
+Faço interfaces em JavaScript, TypeScript e Flutter. Nas APIs uso PHP, Node.js e Go, com MySQL, MariaDB e PostgreSQL. Também cuido da infraestrutura com Linux, Docker, Nginx, Proxmox e Cloudflare.
+
+[Ver como conectei os aplicativos, os painéis e a API do Viral Tickets](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/arquitetura.md)
+
+</details>
+
+## O que você quer tirar do papel?
+
+Pode chegar com um rascunho. Me conta quem vai usar, o que essa pessoa precisa fazer e onde ela trava hoje.
+
+**[Me manda a ideia por e-mail](mailto:marcelino.rundev@gmail.com)** · [Serviços e outros contatos](https://links.marcelino.run)
