@@ -16,15 +16,26 @@ Ainda falta uma resposta. A câmera conseguiu ler o QR, mas o sistema precisa co
 
 Por isso separei os estados da tela. Dá pra acompanhar a diferença nas capturas de demonstração.
 
-[Pronto para ler](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas/operacao.md#app-checkin-leitura) → [Confirmação pendente](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas/operacao.md#app-checkin-pendente) → [Entrada confirmada](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas/operacao.md#app-checkin-confirmado)
+[Pronto para ler](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas/operacao.md#app-checkin-leitura) → [Exemplo de pendência (arquivo)](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas/operacao.md#app-checkin-pendente) → [Entrada confirmada](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas/operacao.md#app-checkin-confirmado)
 
 </details>
 
-[Meu site](https://marcelino.run) · [Ver as 43 telas do Viral](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas.md) · [Falar comigo](mailto:marcelino.rundev@gmail.com)
+[Meu site](https://marcelino.run) · [Explorar as telas do Viral](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas.md) · [Falar comigo](mailto:marcelino.rundev@gmail.com)
 
 ## Da fila do show à sacola do delivery
 
 <a href="https://github.com/marcelinorun/viraltickets-showcase"><img width="100%" src="assets/portfolio/viral-projeto.png" alt="Viral Tickets · Ingressos, vendas e controle de entrada"></a>
+
+<details>
+<summary><strong>Como encontrar uma maquininha no meio do evento?</strong></summary>
+
+No Admin 2.0, cada ponto mostra a última posição recebida. Se um terminal ainda não enviou a localização, ele continua na lista. Fiz esta demonstração com seis equipamentos fictícios. Consegue descobrir quantos aparecem no mapa?
+
+[![Mapa de maquininhas do Admin 2.0 com dados fictícios](assets/portfolio/viral-mapa.jpg)](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas/admin.md)
+
+[Ver os filtros e a ficha de um terminal](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas/admin.md) · Mapa © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright)
+
+</details>
 
 <a href="https://github.com/marcelinorun/one-delivery-showcase"><img width="100%" src="assets/portfolio/one-projeto.png" alt="One Delivery · Pedidos, entregas e gestão de lojas"></a>
 

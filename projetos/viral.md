@@ -1,17 +1,11 @@
-[← Marcelino Gustavo](../README.md) · [Estudo completo no GitHub](https://github.com/marcelinorun/viraltickets-showcase)
+[← Marcelino Gustavo](../README.md) · [Abrir a galeria](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas.md)
 
 # Viral Tickets · Do ingresso à entrada
 
-O visitante descobre o evento no site, apresenta o ingresso pelo aplicativo e recebe uma resposta na portaria. O produtor acompanha outra parte da mesma operação.
+O Admin 2.0 reúne a agenda, as vendas, o cadastro de portarias e o mapa das maquininhas. O Produtor 2.0 organiza as compras, os repasses e as entradas por evento.
 
-[![Viral Tickets · Comparar um mesmo ingresso em três momentos](../assets/portfolio/viral-web.jpg)](../assets/portfolio/viral-web.jpg)
+[![Mapa do Admin 2.0](../assets/portfolio/viral-mapa.jpg)](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas/admin.md)
 
-## Comparar um mesmo ingresso em três momentos
+Demonstração local de 14/12/2026, com dados fictícios. Mapa © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright).
 
-A página pública destaca o programa de indicação e organiza os eventos em categorias. A sequência já documentada nos aplicativos permite acompanhar o que acontece depois da escolha.
-
-No celular, a carteira permite apresentar o ingresso. A equipe de entrada precisa distinguir a leitura pendente da confirmação do servidor.
-
-[Ver a página em largura de celular](../assets/portfolio/viral-mobile.jpg) · [Abrir o projeto](https://viraltickets.com.br/)
-
-*Registro público de 14/12/2026. A captura atual mostra a página pública. Consulte o [estudo de caso](https://github.com/marcelinorun/viraltickets-showcase) para ver os registros anteriores dos aplicativos. Nenhuma compra ou entrada real foi efetuada.*
+[Ver o painel do produtor](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas/produtor-web.md) · [Conhecer o check-in](https://github.com/marcelinorun/viraltickets-showcase/blob/main/docs/telas/operacao.md)
